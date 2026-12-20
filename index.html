@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%22386%20192%20142%20136%22%3E%3Cpath%20d%3D%22M393%20296C386%20240%20440%20196%20496%20200C512%20202%20524%20212%20522%20226%22%20fill%3D%22none%22%20stroke%3D%22%23c9a878%22%20stroke-width%3D%226%22%20stroke-linecap%3D%22round%22/%3E%3Cellipse%20cx%3D%22459%22%20cy%3D%22243%22%20rx%3D%2221%22%20ry%3D%2212%22%20fill%3D%22%23c9ad84%22/%3E%3Cellipse%20cx%3D%22460%22%20cy%3D%22272%22%20rx%3D%2235%22%20ry%3D%2215%22%20fill%3D%22%238c6c42%22/%3E%3Cellipse%20cx%3D%22459%22%20cy%3D%22307%22%20rx%3D%2254%22%20ry%3D%2218%22%20fill%3D%22%232b2723%22/%3E%3C/svg%3E">
 <title>ענבר לוגסי – ליווי זוגי ורגשי</title>
 <meta name="description" content="ענבר לוגסי – פסיכותרפיסטית אישית וזוגית, מוסמכת מטעם מכון נעמי וולפסון. ליווי זוגי בגישת המובחנות וטיפול רגשי פרטני. קליניקות בבית שאן ובמירב. 052-3993293">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -54,9 +55,13 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,
 /* header */
 header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
 .nav{display:flex;align-items:center;gap:18px;max-width:1180px;margin-inline:auto;padding:8px max(5vw,18px);min-height:66px}
-.logo{display:flex;flex-direction:column;line-height:1.15;text-decoration:none;margin-inline-end:auto}
-.logo b{font:700 24px "Frank Ruhl Libre",serif}
-.logo span{font-size:13px;color:var(--soft)}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;margin-inline-end:auto;color:var(--ink)}
+.logo .lt{display:flex;flex-direction:column;line-height:1.15;text-align:right}
+.logo .lt b{font:400 25px Rubik,sans-serif;letter-spacing:.3px}
+.logo .lt span{font-size:13px;color:var(--soft)}
+.logo .ldiv{width:1px;height:38px;background:#d6bf9c}
+.logo .lmark{width:46px;height:44px;flex:none}
+@media (max-width:420px){.logo .lt b{font-size:20px}.logo .lt span{font-size:11.5px}.logo .lmark{width:38px;height:36px}.logo{gap:9px}}
 .links{display:flex;gap:2px;flex-wrap:wrap}
 .links a{text-decoration:none;padding:8px 11px;border-radius:999px;font-size:16px}
 .links a:hover{background:var(--pill)}
@@ -64,7 +69,7 @@ header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 9
 .menu{display:none;background:none;border:0;color:var(--ink);width:44px;height:44px;cursor:pointer;border-radius:10px}
 .bsd{position:absolute;top:2px;inset-inline-start:8px;font-size:12px;line-height:1.2;color:var(--soft)}
 .menu{order:0}.links{order:1}.nav>.btn{order:2}
-.logo{order:3;margin-inline-end:0!important;margin-inline-start:auto;text-align:left}
+.logo{order:3;margin-inline-end:0!important;margin-inline-start:auto}
 @media (max-width:1020px){
   .menu{display:grid;place-items:center}
   .links{display:none;position:absolute;top:100%;inset-inline:0;background:var(--cream);flex-direction:column;padding:10px max(5vw,18px) 18px;border-bottom:1px solid var(--line)}
@@ -257,7 +262,7 @@ footer a{color:inherit;direction:ltr}
 <header>
   <span class="bsd">בס״ד</span>
   <nav class="nav" aria-label="ניווט ראשי">
-    <a class="logo" href="#top"><b>ענבר לוגסי</b><span>פסיכותרפיסטית אישית וזוגית</span></a>
+    <a class="logo" href="#top" aria-label="ענבר לוגסי, פסיכותרפיסטית אישית וזוגית"><span class="lt"><b>ענבר לוגסי</b><span>פסיכותרפיסטית אישית וזוגית</span></span><span class="ldiv"></span><svg class="lmark" viewBox="386 192 142 136" aria-hidden="true"><path d="M393 296C386 240 440 196 496 200C512 202 524 212 522 226" fill="none" stroke="#c9a878" stroke-width="4" stroke-linecap="round"/><ellipse cx="459" cy="243" rx="21" ry="12" fill="#c9ad84"/><ellipse cx="460" cy="272" rx="35" ry="15" fill="#8c6c42"/><ellipse cx="459" cy="307" rx="54" ry="18" fill="currentColor"/></svg></a>
     <div class="links" id="links">
       <a href="#about">אודות</a>
       <a href="#couples">ליווי זוגי</a>
